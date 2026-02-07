@@ -1,0 +1,57 @@
+{
+  "name": "forgekit-figma-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for syncing Figma tokens to Design Systems (Chakra, Tailwind, Docs)",
+  "author": "Rich Tillman <richtillman@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "forgekit": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/cli.ts --format esm --dts --clean",
+    "prepublishOnly": "npm run build",
+    "dev": "tsup src/index.ts src/cli.ts --format esm --watch",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.13.4",
+    "dotenv": "^16.4.5",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/prompts": "^2.4.9",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "chakra-ui",
+    "figma",
+    "mcp",
+    "design-tokens",
+    "theme-sync"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/effinrich/chakra-figma-mcp"
+  },
+  "homepage": "https://forgekit.cloud"
+}
