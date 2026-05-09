@@ -4,6 +4,8 @@
 
 ForgeKit is a powerful CLI tool and MCP Server that syncs Figma variables (design tokens) directly into your project. It supports multiple frameworks, handles complex alias resolution, and manages light/dark modes automatically.
 
+> **Monorepo sibling:** If you work inside the [`effinrich/forgekit`](https://github.com/effinrich/forgekit) repo, there is another `packages/figma-mcp` tree publishing the **same npm name** — pick **one** line of maintenance and treat the other as follow-only ([lineage doc](https://github.com/effinrich/forgekit/blob/main/docs/package-lineage.md)). **Figma plugin** (`@forgekit/figma-plugin`) is a different product surface (runs inside Figma), not this MCP server.
+
 ![ForgeKit Banner](https://placehold.co/1200x300/222/fff?text=ForgeKit+Figma+MCP)
 
 ## 🚀 Why ForgeKit?
